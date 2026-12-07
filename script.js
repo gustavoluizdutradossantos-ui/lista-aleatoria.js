@@ -94,9 +94,20 @@ function sub(event){
 let arrays=[];
 function final(){
     if(maximo<qunt){return 0;}
-    arrays=Vlista(maximo,qunt,vezes);
     let elemento=pagina[i_filhos[4]];
     let texto="";
+    
+    if(vezes==1){
+    arrays=lista(maximo,qunt);
+        texto="[";
+        for(let i=0;i<arrays.length;i++){
+            texto=texto+arrays[i].toString();
+            if(i!=arrays.length-1){texto=texto+","}
+        }
+        texto=texto+"]"
+    }
+    else{
+    arrays=Vlista(maximo,qunt,vezes);
     for(let o=0;o<arrays.length;o++){
        texto=texto+"\n\n"+o.toString()+":"
         let ma=arrays[o].length
@@ -106,6 +117,7 @@ function final(){
             if(i!=ma-1){texto=texto+","}
         }
         texto=texto+"]"
+    }
     }
     elemento.textContent="Array:"+texto;
 
