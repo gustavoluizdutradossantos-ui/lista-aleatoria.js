@@ -32,7 +32,7 @@ function tem(lista=[],num=0){
  }
 //--------pega os elementos-------
 let pagina=document.getRootNode().childNodes[1].childNodes[2].childNodes;
-let i_filhos=[3,7,11,17,19]//divs
+let i_filhos=[3,7,11,17,19,23,21]//objects
 let i_f_f=[1,5]//botoes
 
 pagina[i_filhos[0]].childNodes[i_f_f[0]].addEventListener("click",add)
@@ -45,12 +45,14 @@ pagina[i_filhos[1]].childNodes[i_f_f[1]].addEventListener("click",sub)
 pagina[i_filhos[2]].childNodes[i_f_f[0]].addEventListener("click",add)
 pagina[i_filhos[2]].childNodes[i_f_f[1]].addEventListener("click",sub)
 
+pagina[i_filhos[5]].addEventListener("click",copy)
+
+
 pagina[i_filhos[3]].addEventListener("click",final)
 //------------------função para pegar as informações----------
 let maximo=0;
 let qunt=0;
 let vezes=1;
-
 function add(event){
     switch(event.target.id){
         case "adiconar":
@@ -91,6 +93,7 @@ function sub(event){
 };
 let arrays=[];
 function final(){
+    if(maximo<qunt){return 0;}
     arrays=Vlista(maximo,qunt,vezes);
     let elemento=pagina[i_filhos[4]];
     let texto="";
@@ -104,5 +107,24 @@ function final(){
         }
         texto=texto+"]"
     }
-    elemento.textContent=texto;
+    elemento.textContent="Array:"+texto;
+
+    tjson=JSON.stringify(arrays)
+    console.log(tjson)
+}
+let tjson="";
+let mudou=0;
+function copy(){
+    try {
+        navigator.clipboard.writeText(tjson);
+        pagina[i_filhos[6]].textContent="Json:"+tjson;
+        pagina[i_filhos[5]].textContent="copiado";
+        setTimeout(()=>{
+            pagina[i_filhos[5]].textContent="copie"
+        },400)
+    }
+    catch(erro)
+    {
+        console.log(erro)
+    }
 }
