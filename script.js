@@ -128,12 +128,25 @@ let tjson="";
 let mudou=0;
 function copy(){
     try {
+
+if(arrays.length>0){
+
         navigator.clipboard.writeText(tjson);
         pagina[i_filhos[6]].textContent="Json:"+tjson;
         pagina[i_filhos[5]].textContent="copiado";
         setTimeout(()=>{
             pagina[i_filhos[5]].textContent="copie"
         },400)
+
+}
+eles{
+
+pagina[i_filhos[5]].textContent="error 404:list ";
+        setTimeout(()=>{
+            pagina[i_filhos[5]].textContent="copie"
+        },400)
+}
+
     }
     catch(erro)
     {
