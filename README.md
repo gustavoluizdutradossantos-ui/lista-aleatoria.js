@@ -3,15 +3,15 @@ and i guessed of how i can made it.
 i explain my script and what's tags i ussed, I made my site to help my father
 by making a list of random numbers and sorry by my bad english i made it for fun
 #### Project Structure: 
-|_ index.html # Page structure and DOM elements
-|_ style.css  # Layout and typography styling
-|_ script.js  # textContent management, list generation, and clipboard actions
-index.html:
+#### |_ index.html # Page structure and DOM elements
+#### |_ style.css  # Layout and typography styling
+#### |_ script.js  # textContent management, list generation, and clipboard actions
+#### index.html:
     uses:[
         head:[title,link,script],
         body:[h2,div,button,output,h3]
         ]
-style.css:
+#### style.css:
     uses:[
         [box-sizing]
         [margin,padding,min-height,width,overflow-x,font-family]
@@ -19,7 +19,7 @@ style.css:
         [max-width]
         [cursor,min-width,text-align,font-weight]   
         ]
-script.js:
+#### script.js:
     uses:[
         document.getRootNode(): use like a B-tree,
         event: get the button you press and some information,
