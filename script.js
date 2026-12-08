@@ -122,11 +122,11 @@ function final(){
     elemento.textContent="Array:"+texto;
 
     tjson=JSON.stringify(arrays)
-    console.log(tjson)
 }
 let tjson="";
 let mudou=0;
 function copy(){
+    if(arrays.length>0){
     try {
         navigator.clipboard.writeText(tjson);
         pagina[i_filhos[6]].textContent="Json:"+tjson;
@@ -138,5 +138,11 @@ function copy(){
     catch(erro)
     {
         console.log(erro)
+    }}
+    else{
+        pagina[i_filhos[5]].textContent="error 404:list";
+        setTimeout(()=>{
+            pagina[i_filhos[5]].textContent="copie"
+        },600)
     }
 }
