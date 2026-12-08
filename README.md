@@ -2,6 +2,8 @@
 
 A simple web app that generates random, non-repeating numbers in one or more lists. Built with vanilla JavaScript and designed to run directly in the browser.
 
+> **Branch note:** This branch shares the same purpose as the main project, with reorganized code for cleaner structure and maintainability.
+
 **Repository:** https://github.com/gustavoluizdutradossantos-ui/lista-aleatoria.js
 
 ## Features
