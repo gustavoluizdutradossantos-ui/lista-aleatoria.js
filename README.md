@@ -6,6 +6,9 @@ by making a list of random numbers and sorry by my bad english i made it for fun
 #### |_ index.html # Page structure and DOM elements
 #### |_ style.css  # Layout and typography styling
 #### |_ script.js  # textContent management, list generation, and clipboard actions
+
+#### I Have a new Breanch i used copilot to help in README if you want a better understand
+
 #### index.html:
     uses:[
         head:[title,link,script],
